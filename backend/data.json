@@ -1,0 +1,236 @@
+{
+    "products":  [
+                     {
+                         "id":  1,
+                         "title":  "Nike Air Jordan 1 Low OG (Real Test $0.01)",
+                         "price":  0.01,
+                         "description":  "The Air Jordan 1 Low OG remakes the classic sneaker with new colors and textures. Configured at $0.01 for live ABA KHQR payment testing.",
+                         "category":  "sneakers",
+                         "image":  "http://localhost:3000/images/p1.png",
+                         "rating":  {
+                                        "rate":  4.9,
+                                        "count":  340
+                                    },
+                         "sizes":  [
+                                       "40",
+                                       "41",
+                                       "42",
+                                       "43",
+                                       "44"
+                                   ],
+                         "colors":  [
+                                        "Black/White",
+                                        "Chicago Red",
+                                        "Shadow Grey"
+                                    ]
+                     },
+                     {
+                         "id":  2,
+                         "title":  "Adidas Samba OG Classic (Real Test $0.01)",
+                         "price":  0.01,
+                         "description":  "Born on the pitch, the Samba is a timeless icon of street style. Configured at $0.01 for live ABA KHQR payment testing.",
+                         "category":  "sneakers",
+                         "image":  "http://localhost:3000/images/p2.png",
+                         "rating":  {
+                                        "rate":  4.8,
+                                        "count":  280
+                                    },
+                         "sizes":  [
+                                       "39",
+                                       "40",
+                                       "41",
+                                       "42",
+                                       "43"
+                                   ],
+                         "colors":  [
+                                        "White/Black",
+                                        "Core Black",
+                                        "Cloud White"
+                                    ]
+                     },
+                     {
+                         "id":  3,
+                         "title":  "New Balance 2002R Protection Pack",
+                         "price":  160,
+                         "description":  "A nod to 2000s running style with rough-cut suede overlays and responsive ABZORB cushioning for premium all-day comfort.",
+                         "category":  "sneakers",
+                         "image":  "http://localhost:3000/images/p3.png",
+                         "rating":  {
+                                        "rate":  4.7,
+                                        "count":  195
+                                    },
+                         "sizes":  [
+                                       "40",
+                                       "41",
+                                       "42",
+                                       "43",
+                                       "44"
+                                   ],
+                         "colors":  [
+                                        "Rain Cloud",
+                                        "Phantom",
+                                        "Mirage Grey"
+                                    ]
+                     },
+                     {
+                         "id":  4,
+                         "title":  "Casio G-Shock GA-2100 CasiOak",
+                         "price":  110,
+                         "description":  "Octagonal bezel design with carbon core guard structure. Tough, slim, and water-resistant to 200 meters.",
+                         "category":  "watches",
+                         "image":  "http://localhost:3000/images/p4.png",
+                         "rating":  {
+                                        "rate":  4.9,
+                                        "count":  420
+                                    },
+                         "sizes":  [
+                                       "Standard"
+                                   ],
+                         "colors":  [
+                                        "All Black",
+                                        "Military Green",
+                                        "Solar Yellow"
+                                    ]
+                     },
+                     {
+                         "id":  5,
+                         "title":  "Seiko 5 Sports Automatic",
+                         "price":  250,
+                         "description":  "Automatic movement with manual winding capability, rotating bezel, Day/Date calendar, and stainless steel case with LumiBrite hands.",
+                         "category":  "watches",
+                         "image":  "http://localhost:3000/images/p5.png",
+                         "rating":  {
+                                        "rate":  4.8,
+                                        "count":  150
+                                    },
+                         "sizes":  [
+                                       "38mm",
+                                       "40mm"
+                                   ],
+                         "colors":  [
+                                        "Navy Blue",
+                                        "Sunburst Silver",
+                                        "Matte Black"
+                                    ]
+                     },
+                     {
+                         "id":  6,
+                         "title":  "Tissot PRX Powermatic 80",
+                         "price":  675,
+                         "description":  "Slim, smooth Swiss mechanical timepiece with an integrated bracelet and an 80-hour power reserve Nivachron balance spring.",
+                         "category":  "watches",
+                         "image":  "http://localhost:3000/images/p6.png",
+                         "rating":  {
+                                        "rate":  4.9,
+                                        "count":  88
+                                    },
+                         "sizes":  [
+                                       "35mm",
+                                       "40mm"
+                                   ],
+                         "colors":  [
+                                        "Ice Blue",
+                                        "Deep Green",
+                                        "Emerald"
+                                    ]
+                     },
+                     {
+                         "id":  7,
+                         "title":  "Carhartt WIP Regular Cargo Pants",
+                         "price":  135,
+                         "description":  "Constructed from heavyweight cotton ripstop with double-layer knees, multiple utility pockets, and adjustable tie cuffs.",
+                         "category":  "streetwear",
+                         "image":  "http://localhost:3000/images/p7.png",
+                         "rating":  {
+                                        "rate":  4.7,
+                                        "count":  210
+                                    },
+                         "sizes":  [
+                                       "28",
+                                       "30",
+                                       "32",
+                                       "34"
+                                   ],
+                         "colors":  [
+                                        "Cypress Green",
+                                        "Leather Brown",
+                                        "Black"
+                                    ]
+                     },
+                     {
+                         "id":  8,
+                         "title":  "Stüssy 8-Ball Heavyweight Graphic Tee",
+                         "price":  50,
+                         "description":  "Relaxed fit 100% cotton crewneck tee featuring screenprinted iconic Stüssy 8-Ball graphics on left chest and back.",
+                         "category":  "streetwear",
+                         "image":  "http://localhost:3000/images/p8.png",
+                         "rating":  {
+                                        "rate":  4.6,
+                                        "count":  315
+                                    },
+                         "sizes":  [
+                                       "S",
+                                       "M",
+                                       "L",
+                                       "XL"
+                                   ],
+                         "colors":  [
+                                        "Vintage Black",
+                                        "Natural",
+                                        "White"
+                                    ]
+                     },
+                     {
+                         "id":  9,
+                         "title":  "Stüssy Basic Oversized Fleece Hoodie",
+                         "price":  125,
+                         "description":  "Heavyweight dry fleece pullover hoodie with kangaroo pocket, ribbed cuffs, and iconic embroidered script logo.",
+                         "category":  "hoodies",
+                         "image":  "http://localhost:3000/images/p9.png",
+                         "rating":  {
+                                        "rate":  4.9,
+                                        "count":  480
+                                    },
+                         "sizes":  [
+                                       "S",
+                                       "M",
+                                       "L",
+                                       "XL"
+                                   ],
+                         "colors":  [
+                                        "Black",
+                                        "Heather Ash",
+                                        "Pine Green"
+                                    ]
+                     },
+                     {
+                         "id":  10,
+                         "title":  "Essentials Fear of God Relaxed Hoodie",
+                         "price":  95,
+                         "description":  "Crafted from plush cotton-blend fleece, tailored with dropped shoulders and subtle rubberized Essentials branding across the chest.",
+                         "category":  "hoodies",
+                         "image":  "http://localhost:3000/images/p10.png",
+                         "rating":  {
+                                        "rate":  4.8,
+                                        "count":  520
+                                    },
+                         "sizes":  [
+                                       "S",
+                                       "M",
+                                       "L",
+                                       "XL"
+                                   ],
+                         "colors":  [
+                                        "Desert Taupe",
+                                        "Dark Oatmeal",
+                                        "Stretch Limo"
+                                    ]
+                     }
+                 ],
+    "users":  [
+
+              ],
+    "orders":  [
+
+               ]
+}

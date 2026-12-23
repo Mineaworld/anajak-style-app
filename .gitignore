@@ -1,0 +1,57 @@
+# Large local deliverables / media / binaries
+Anajak Style.apk
+Anajak Style Demo.mp4
+Anajak Style - Final Project.zip
+*.apk
+*.aab
+*.ipa
+*.mp4
+*.mov
+*.zip
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+key.properties
+
+# Local backups & runtime data
+*.local.json
+
+# Node.js / Backend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Flutter / Dart / Mobile (supplements ecommerce_app/.gitignore)
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/coverage/
+**/android/local.properties
+**/android/.gradle/
+**/ios/Pods/
+**/ios/.symlinks/
+
+# IDEs & Editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS & Temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.swp
